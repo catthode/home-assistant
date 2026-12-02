@@ -1,5 +1,12 @@
 {
   "name": "Home Assistant",
-  "icon": "fa-solid fa-house-signal",
-  "description": "HACS-ready warm OLED theme for Home Assistant."
+  "description": "HACS-ready dashboard theme for cards, controls, states, and code editors.",
+  "keywords": "home assistant home automation hacs dashboard theme",
+  "icon": {
+    "glyph": "⌂"
+  },
+  "install": {
+    "text": "Add as a HACS custom theme repo",
+    "copy": "https://github.com/catthode/home-assistant"
+  }
 }
